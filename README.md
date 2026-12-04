@@ -1,93 +1,106 @@
-Amir Mohammad Maleki
 
-Backend Developer | Product Builder
+<h1 align="center">Hey, I'm Amir Mohammad 👋</h1>
 
-I build backend systems and turn ideas into practical software products.
-
-My main focus is backend development with Node.js, building APIs, working with databases, and solving real-world problems through software.
-
-I’m also learning Next.js to expand my skills in full-stack development.
-
-⸻
-
-About Me
-
-* Focused on Backend Development with Node.js
-* Experienced with building REST APIs and backend systems
-* Working with MongoDB and MySQL
-* Exploring frontend development with Next.js
-* Interested in software architecture, product development, and scalable systems
-
-I believe great software starts with understanding problems and building useful solutions.
-
-⸻
-
-Tech Stack
-
-Backend
-
-Node.js Express.js Socket.IO
-
-Programming Languages
-
-JavaScript
-
-Databases
-
-MongoDB MySQL
-
-Frontend
-
-Next.js React.js HTML CSS
-
-Tools
-
-Git GitHub Postman
-
-⸻
-
-Currently Learning
-
-* Next.js
-* TypeScript
-* System Design
-* Advanced Software Architecture
-
-⸻
-
-Selected Projects
-
-Hospital Shift Management
-
-A backend system for managing hospital staff schedules and shift exchange workflows.
-
-* Shift management
-* Shift exchange logic
-* Real-time communication with Socket.IO
-* Authentication and business logic
-
-Radio Backend
-
-A backend project for a social audio platform.
-
-* Audio-related features
-* API development
-* Backend architecture
-
-E-commerce API
-
-A backend project focused on e-commerce functionality and business logic.
-
-⸻
-
-My Vision
-
-I’m interested in building useful technology products, solving meaningful problems, and eventually creating products that reach a global audience.
-
-I don’t just want to write code. I want to build things that matter.
-
-⸻
+<h3 align="center">
+  Backend Developer | Node.js | Product Builder
+</h3>
 
 <p align="center">
-  <b>Build with purpose. Think in systems. Create value.</b>
+  I build backend systems, APIs, and practical software products.
+</p>
+
+<p align="center">
+  <a href="https://ibush8-portfolio.onrender.com">
+    Portfolio
+  </a>
+  ·
+  <a href="https://www.linkedin.com/in/amir-mohammad-maleki-53511a424/">
+    LinkedIn
+  </a>
+  ·
+  <a href="mailto:AmirmohammadMaleki.201@gmail.com">
+    Email
+  </a>
+</p>
+
+---
+
+## About Me
+
+I'm a developer focused on backend engineering
+and building practical software solutions.
+
+My main focus is Node.js and backend development,
+with experience building REST APIs, database-driven
+applications, and business logic systems.
+
+I enjoy turning ideas into working products
+and solving real-world technical problems.
+
+## Tech Stack
+
+**Backend**
+- Node.js
+- Express.js
+- REST APIs
+- Socket.IO
+
+**Databases**
+- MongoDB
+- MySQL
+
+**Frontend**
+- JavaScript
+- React
+- Next.js
+
+**Tools**
+- Git & GitHub
+- Postman
+- Prisma
+
+## Featured Projects
+
+### TCM — Taekwondo Club Management
+A management platform for Taekwondo clubs.
+
+`Next.js` `Prisma` `MySQL`
+
+[View Project](https://tcmapp.ir)
+
+### Hospital Shift Management API
+A backend system for employee scheduling
+and shift exchange workflows.
+
+`Node.js` `Express` `MongoDB` `JWT`
+
+[View Repository](https://github.com/IBush-8/hospital-shift-management-api)
+
+### Radio — Social Audio Platform
+A backend for an audio-focused social platform.
+
+`Node.js` `Express` `MongoDB`
+
+[View Repository](https://github.com/IBush-8/radio-backend)
+
+### E-commerce API
+Backend services for an online store.
+
+`Node.js` `Express` `MongoDB`
+
+[View Repository](https://github.com/IBush-8/ecommerce-api)
+
+---
+
+## Current Focus
+
+- Building reliable backend systems
+- Improving API design and architecture
+- Learning TypeScript through practical projects
+- Building useful software products
+
+---
+
+<p align="center">
+  <i>Build with purpose. Think in systems. Create value.</i>
 </p>
